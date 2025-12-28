@@ -19,6 +19,7 @@ In terms of compatibility, it should work both on Windows and Linux. MacOS has n
 - Limited customizability
 
 ## What I could improve/add in the future
+- Add screenshots to this page
 - Skipping the TOS page when not filled
 - Letting apps be launched in sub-folders of the program
 - Fix the DAMN mess that is the code
