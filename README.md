@@ -1,3 +1,5 @@
+![builder preview](screenshot/builder.png)
+
 # PyInstaller-Builder
 A Python Tkinter written builder that builds installers. (Not affiliated with PyInstaller the program packager)
 
@@ -30,3 +32,13 @@ In terms of compatibility, it should work both on Windows and Linux. MacOS has n
 
 ## Credits
 - ChatGPT (resource and help for some Python libraries)
+
+## Installer screenshots
+Intro screen
+![example of installer 1](screenshot/example_page1.png)
+TOS screen
+![example of installer 2](screenshot/example_page2.png)
+Install screen
+![example of installer 3](screenshot/example_page3.png)
+Post-install screen
+![example of installer 4](screenshot/example_page4.png)
